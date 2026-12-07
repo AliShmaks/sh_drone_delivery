@@ -1,0 +1,19 @@
+SHARARAH SCRIPTS — PROPRIETARY LICENSE
+
+Copyright (c) 2026 SHARARAH Scripts. All rights reserved.
+
+Permission is granted to the original purchaser/licensee to install and use this
+resource on their own FiveM server(s), subject to the purchase or distribution
+terms supplied by SHARARAH Scripts.
+
+You may configure the resource for your own server. You may not redistribute,
+resell, sublicense, publish, leak, or share the resource or substantial portions
+of its source code with third parties, whether modified or unmodified, without
+prior written permission from SHARARAH Scripts.
+
+This resource is provided "as is", without warranty of any kind, express or
+implied. The copyright holder is not liable for claims or damages arising from
+its use.
+
+If you received this resource under a separate written agreement, that agreement
+controls where its terms conflict with this notice.
